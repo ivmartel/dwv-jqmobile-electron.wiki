@@ -2,7 +2,7 @@ Welcome to the dwv-jqmobile-electron wiki!
 
 # Build from scratch
 
-Here are the commands to get code and create a host specific package.
+Here are the commands to get the code and create a host specific package.
 ``` bash
 # get the code
 git pull https://github.com/ivmartel/dwv-jqmobile-electron.git
