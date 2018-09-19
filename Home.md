@@ -18,6 +18,22 @@ yarn run package
 
 The result can be found in the `build` folder.
 
+# CLI usage
+
+```
+Standalone medical image viewer using dwv. 
+
+Usage: dwv-jqmobile-electron [files] [options]
+
+Options:
+  -h, --help Show help
+  -d, --dev  Run with dev tools
+  --version  Show version
+
+Examples:
+  dwv-jqmobile-electron file1.dcm file2.dcm
+```
+
 # Viewer modifications
 
 The main modification to the original viewer code is the module declaration in the `index.html`.
