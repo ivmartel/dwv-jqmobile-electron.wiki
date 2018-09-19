@@ -1,0 +1,36 @@
+Welcome to the dwv-jqmobile-electron wiki!
+
+# Build from scratch
+
+Here are the commands to get code and create a host specific package.
+``` bash
+# get the code
+git pull https://github.com/ivmartel/dwv-jqmobile-electron.git
+# install viewer dependencies
+cd dwv-jqmobile-electron/viewer
+yarn install
+# install package dependencies
+cd ..
+yarn install
+# create package
+yarn run package
+```
+
+The result can be found in the `build` folder.
+
+# Viewer modifications
+
+The main modification to the original viewer code is the module declaration in the `index.html`.
+
+```html
+<!-- Insert this line above script imports  -->
+<script>if (typeof module === 'object') {window.module = module; module = undefined;}</script>
+
+<!-- normal script imports etc  -->
+
+<!-- Insert this line after script imports -->
+<script>if (window.module) module = window.module;</script>
+```
+(source: SO [electron-jquery-is-not-defined#37480521](https://stackoverflow.com/questions/32621988/electron-jquery-is-not-defined#37480521))
+
+The service worker registration code (`register-sw.js`) is not loaded (not sure if it is needed in standalone) and the Google and Dropbox loaders are commented out.
