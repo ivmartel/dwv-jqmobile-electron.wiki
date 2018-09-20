@@ -28,9 +28,9 @@ Standalone medical image viewer using dwv.
 Usage: dwv-jqmobile-electron [files] [options]
 
 Options:
-  -h, --help Show help
-  -d, --dev  Run with dev tools
-  --version  Show version
+  --version   Show version number  [boolean]
+  -d, --dev   Run with dev tools   [boolean]
+  -h, --help  Show help            [boolean]
 
 Examples:
   dwv-jqmobile-electron file1.dcm file2.dcm
