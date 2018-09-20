@@ -18,7 +18,7 @@ yarn install
 yarn run package
 ```
 
-The result can be found in the `build` folder.
+The result can be found in the `build` folder. The packaging is done with [electron-packager](https://www.npmjs.com/package/electron-packager), see its doc for packaging options.
 
 # CLI usage
 
