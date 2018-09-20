@@ -7,7 +7,7 @@ Prerequisite: a package manager such as [yarn](https://yarnpkg.com) or [npm](htt
 Here are the commands to get the code and create a host specific package.
 ``` bash
 # get the code
-git pull https://github.com/ivmartel/dwv-jqmobile-electron.git
+git clone https://github.com/ivmartel/dwv-jqmobile-electron.git
 # install viewer dependencies
 cd dwv-jqmobile-electron/viewer
 yarn install --prod
